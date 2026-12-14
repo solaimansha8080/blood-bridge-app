@@ -1,0 +1,24 @@
+:root{--red:#C8102E;--red-dark:#9B0C23;--red-tint:#FCE9EC;--ink:#1A1A1A;--muted:#5E5E5E;--bg:#fff;--line:#E8D5D9;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root{--red:#E0233F;--red-dark:#B81A31;--red-tint:#2A1216;--ink:#F4F0F0;--muted:#B9AEB0;--bg:#141011;--line:#3A2A2D}}
+*,*::before,*::after{box-sizing:inherit}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Source Sans 3",system-ui,sans-serif}
+.top{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.top a{text-decoration:none;display:flex;align-items:center;gap:12px;color:inherit;font-weight:700}
+.logo{font-family:"Permanent Marker",cursive,sans-serif;font-size:2rem;line-height:1;color:#000;background:#fff;width:46px;height:46px;display:grid;place-items:center;border-radius:46% 54% 50% 50%/55% 45% 55% 45%;transform:rotate(-4deg);border:2px solid #000}
+main{max-width:520px;margin:0 auto;padding:28px 20px 60px}
+h1{margin:0 0 6px;font-size:1.7rem}
+.sub{color:var(--muted);margin:0 0 22px}
+label{display:block;font-weight:600;margin:16px 0 6px}
+input,select,textarea{width:100%;font:inherit;padding:12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+input:focus-visible,select:focus-visible,textarea:focus-visible,.btn:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.check{display:flex;gap:10px;align-items:center;font-weight:600}
+.check input{width:auto}
+.btn{display:block;width:100%;margin-top:22px;background:var(--red);color:#fff;border:0;border-radius:8px;padding:14px;font:700 1rem inherit;cursor:pointer}
+.btn:hover{background:var(--red-dark)}
+.btn.ghost{background:transparent;color:var(--red);border:2px solid var(--red);margin-top:10px}
+.btn[disabled]{opacity:.6;cursor:wait}
+#msg{margin-top:16px;padding:12px;border-radius:8px;display:none}
+#msg.err{display:block;background:var(--red-tint);color:var(--red)}
+#msg.ok{display:block;background:var(--red-tint);color:var(--ink)}
+.note{color:var(--muted);font-size:.9rem}
